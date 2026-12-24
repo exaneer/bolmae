@@ -194,6 +194,12 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .uis img{display:block;width:100%;border-radius:10px;border:6px solid #15181d}
 .uis img:nth-child(1){grid-column:1/13}.uis img:nth-child(2){grid-column:1/9;align-self:start}.uis img:nth-child(3){grid-column:9/13;align-self:start}
 .uis figcaption{grid-column:1/13;color:var(--muted);font-size:.9rem}
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.works article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center}
+.works .ph{display:grid;grid-template-columns:1fr 1fr;gap:8px}.works img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+.works h3{font:700 1.12rem/1.4 var(--f-head);margin:4px 0 8px}.works .lk{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px}.works .lk a{color:var(--brand);font-weight:700;padding:8px 0}
+@media (max-width:1000px){.works{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.works article{grid-template-columns:minmax(0,1fr)}.works .ph{max-width:260px}}
 .unit{margin:0;text-align:center}
 .unit figcaption{color:var(--muted);font-size:.85rem;margin-top:14px}
 .scr{max-width:330px;margin:0 auto;background:#15202e;padding:14px 14px 40px;border-radius:14px;text-align:left}
@@ -322,6 +328,22 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
       </ul>
     </div>
     <figure class="uis"><img src="img/u1.webp" loading="lazy" alt="라인별 가동 상태와 생산량을 보여 주는 공장 현황 화면 예시"><img src="img/u3.webp" loading="lazy" alt="양품과 불량 수량을 입력하는 화면 예시"><img src="img/u2.webp" loading="lazy" alt="스터디카페 좌석을 고르는 화면 예시"><figcaption>공장 현황, 수량 입력, 좌석 선택 화면. 보기용으로 만든 예시입니다.</figcaption></figure>
+  </div>
+  <div class="wrap">
+    <h3 class="grp" style="margin-top:56px">개발한 프로그램</h3>
+    <p style="color:var(--muted)">프로그램은 협력사 (주)엑사니어가 직접 개발합니다. 아래는 엑사니어가 만들어 운영하는 프로그램입니다.</p>
+    <div class="works">
+      <article>
+        <div class="ph"><img src="img/w1.webp" loading="lazy" alt="EXA Languages 앱에서 튜터가 인사하는 화면"><img src="img/w2.webp" loading="lazy" alt="EXA Languages 앱에서 일본어 문장의 뜻을 보는 화면"></div>
+        <div><p class="tag">어학 학습 앱</p><h3>EXA Languages (엑사 랭귀지스)</h3><p>언어마다 전담 튜터가 화면에 나와 5분씩 말을 가르칩니다. 듣고, 따라 말하고, 짧은 대화까지 이어집니다.</p>
+        <p class="lk"><a href="https://apps.apple.com/kr/app/id6793985973" target="_blank" rel="noopener">앱스토어</a><a href="https://play.google.com/store/apps/details?id=com.exaneer.exalanguages" target="_blank" rel="noopener">구글 플레이</a></p></div>
+      </article>
+      <article>
+        <div class="ph"><img src="img/w3.webp" loading="lazy" alt="플랑크톤 앱의 결재할 일 화면"><img src="img/w4.webp" loading="lazy" alt="플랑크톤 앱에서 지출을 확인하고 승인하는 화면"></div>
+        <div><p class="tag">회사 업무 자동화</p><h3>플랑크톤 (Plankton)</h3><p>급여, 회계, 판매·재고, 결재를 회사 방식에 맞춰 처리하는 업무 프로그램입니다. 컴퓨터로 일하고 휴대폰으로 결재합니다.</p>
+        <p class="lk"><a href="https://play.google.com/store/apps/details?id=com.exaneer.plankton" target="_blank" rel="noopener">구글 플레이</a></p></div>
+      </article>
+    </div>
   </div>
 </section>
 
