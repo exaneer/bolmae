@@ -24,6 +24,7 @@ document.addEventListener('click',function(e){
   else if(h.indexOf('sms:')===0)send('click_sms',p);
   else if(h.indexOf('mailto:')===0)send('click_email',p);
   else if(/#quote$/.test(h))send('click_quote',p);
+  else if(h.indexOf('blog.naver.com')>0)send('click_blog',p);
 },true);
 document.addEventListener('toggle',function(e){
   var d=e.target;if(d.tagName!=='DETAILS'||!d.open||!e.isTrusted||!ready)return;
